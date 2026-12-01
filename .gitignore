@@ -1,0 +1,25 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+*.bak
+
+# Secrets (Wi-Fi credentials copied from the example file)
+include/wifi_secrets.h
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Model files are large — keep them out of git
+*.onnx
+*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
